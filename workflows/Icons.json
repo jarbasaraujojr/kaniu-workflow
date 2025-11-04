@@ -1,0 +1,30 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "  {\n    \"vacina\": \"syringe\",\n    \"acidente\": \"heart-crack\",\n    \"observacao\": \"comment-dots\",\n    \"animal\": \"paw\",\n    \"casa\": \"house\",\n    \"usuario\": \"user\",\n    \"canil\": \"shield-dog\",\n    \"info\": \"circle-info\",\n    \"adotado\" : \"house-heart\",\n    \"internado\": \"hospital\",\n    \"desaparecido\": \"map-location-dot\",\n    \"falecido\": \"tombstone\",\n    \"todos\": \"globe\",\n    \"animais\": \"paw\",\n    \"canil\": \"house\",\n    \"animais\": \"paw\",\n    \"lixeira\": \"trash\",\n    \"realizado\": \"square-check\",\n    \"concluido\": \"calendar-check\",\n    \"agendado\": \"alarm-clock\",\n    \"agenda\": \"calendar-days\"\n  }",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -2304,
+        -16
+      ],
+      "id": "c79049ec-7eb4-4d47-9496-97694905aa19",
+      "name": "Icons"
+    }
+  ],
+  "connections": {
+    "Icons": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}

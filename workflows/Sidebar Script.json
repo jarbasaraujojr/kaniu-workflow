@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "jsCode": "const script = `\n    <script>\n      const sidebar = document.getElementById('sidebar');\n      const toggleBtn = document.getElementById('sidebar-toggle');\n      const mainContent = document.querySelector('.main-with-sidebar');\n    \n      toggleBtn.addEventListener('click', () => {\n        sidebar.classList.toggle('collapsed');\n        mainContent.classList.toggle('expanded');\n      });\n    </script>\n`;\n\nreturn {script};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -944,
+        -16
+      ],
+      "id": "c39b8dbe-7a67-428d-ac7d-cdcc9369df32",
+      "name": "Sidebar Script"
+    }
+  ],
+  "connections": {
+    "Sidebar Script": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}

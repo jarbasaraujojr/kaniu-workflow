@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "jsCode": "/**********************************************\n/* Kaniu - Página de Histórico de Eventos\n/* Conteúdo Específico (sem estrutura HTML completa)\n/*\n/* Este arquivo gera apenas o conteúdo específico:\n/* - navbar_html: Tabs de filtro (Realizados, Programados, Atrasados)\n/* - page_html: Tabela de eventos com paginação\n/* - page_css: Estilos do histórico\n/* - page_script: JavaScript do histórico\n/**********************************************/\n\n// ===== IMPORTA CSS DA PÁGINA =====\nconst historico_css = $('Historico Css').first().json.css;\n\n// ===== IMPORTA MÓDULOS JAVASCRIPT =====\nconst jsAPI = $('JS API Module').first().json.script;\nconst jsDOMHelpers = $('JS DOM Helpers').first().json.script;\nconst jsStateManager = $('JS State Manager').first().json.script;\nconst jsHistorico = $('Historico Script Refactored').first().json.script;\n\n// ===== NAVBAR (TABS DE FILTRO) =====\nconst navbar_html = `\n<div class=\"tab-nav\">\n    <button class=\"tab-btn active\" data-tab=\"realizados\">\n        <i class=\"fa-solid fa-check-circle\"></i>\n        Realizados\n    </button>\n    <button class=\"tab-btn\" data-tab=\"programados\">\n        <i class=\"fa-solid fa-calendar-days\"></i>\n        Programados\n    </button>\n    <button class=\"tab-btn\" data-tab=\"atrasados\">\n        <i class=\"fa-solid fa-exclamation-triangle\"></i>\n        Atrasados\n    </button>\n</div>\n`;\n\n// ===== CONTEÚDO DA PÁGINA =====\nconst page_html = `\n<section class=\"historico-content\">\n  <div class=\"table-card\">\n\n    <!-- Header da Tabela -->\n    <div class=\"table-header\">\n      <div class=\"table-title\">\n        <i class=\"fa-solid fa-list\"></i>\n        <span id=\"table-title\">Eventos Realizados</span>\n      </div>\n      <div class=\"table-info\">\n        <span id=\"records-count\">0 registros</span>\n      </div>\n    </div>\n\n    <!-- Tabela -->\n    <div class=\"table-wrapper\">\n      <table class=\"eventos-table\">\n        <thead>\n          <tr>\n            <th>Data</th>\n            <th>Animal</th>\n            <th>Tipo</th>\n            <th>Descrição</th>\n            <th>Veterinário</th>\n            <th>Clínica</th>\n            <th class=\"actions-col\">Ações</th>\n          </tr>\n        </thead>\n        <tbody id=\"eventos-tbody\">\n          <tr>\n            <td colspan=\"7\" class=\"empty-message\">\n              <i class=\"fa-solid fa-spinner fa-spin\"></i>\n              Carregando eventos...\n            </td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n\n    <!-- Paginação -->\n    <div class=\"table-pagination\">\n      <button class=\"btn-page\" id=\"prev-page\" disabled>\n        <i class=\"fa-solid fa-chevron-left\"></i>\n        Anterior\n      </button>\n      <span class=\"page-info\">\n        Página <span id=\"current-page\">1</span> de <span id=\"total-pages\">1</span>\n      </span>\n      <button class=\"btn-page\" id=\"next-page\" disabled>\n        Próxima\n        <i class=\"fa-solid fa-chevron-right\"></i>\n      </button>\n    </div>\n\n  </div>\n</section>\n`;\n\n// ===== CSS DA PÁGINA =====\nconst page_css = historico_css;\n\n// ===== JAVASCRIPT DA PÁGINA =====\nconst page_script = `\n<!-- ===== JAVASCRIPT MODULAR ===== -->\n${jsAPI}\n${jsDOMHelpers}\n${jsStateManager}\n\n<!-- ===== SCRIPT DA PÁGINA ===== -->\n${jsHistorico}\n`;\n\n// ===== RETORNA DADOS PARA O INDEX GERAL =====\nreturn [{\n  json: {\n    page_title: 'Kaniu :: Histórico de Eventos',\n    navbar_html: navbar_html,\n    page_html: page_html,\n    page_css: page_css,\n    page_script: page_script\n  }\n}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1280,
+        256
+      ],
+      "id": "55316bfd-136b-4cb8-8941-fc6423fa274d",
+      "name": "Historico"
+    }
+  ],
+  "connections": {
+    "Historico": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}

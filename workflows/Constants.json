@@ -1,0 +1,57 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "25a0b953-d8c5-4d02-b97c-609d88eb0022",
+              "name": "img_logo",
+              "value": "https://viralatinhaz.uzd6db.easypanel.host/assets/kaniu-logo-blue.png",
+              "type": "string"
+            },
+            {
+              "id": "6ddb1ed1-4e1c-469e-ace0-014a2d906a49",
+              "name": "fav_icon",
+              "value": "https://viralatinhaz.uzd6db.easypanel.host/assets/kaniu-fav-icon-blue.png",
+              "type": "string"
+            },
+            {
+              "id": "0f28499b-2cb0-4a7d-a827-0435c5e410f1",
+              "name": "dog_font",
+              "value": "https://viralatinhaz.uzd6db.easypanel.host/assets/fonts/GoodDog.ttf",
+              "type": "string"
+            },
+            {
+              "id": "30b05b97-95a1-4c9e-9cfc-252a58a0f9bf",
+              "name": "filter_satus",
+              "value": "={{ $json.query.status }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -2528,
+        -16
+      ],
+      "id": "29deb5f3-c4e2-4cbd-88f7-68a7694a510c",
+      "name": "Constants",
+      "notesInFlow": true
+    }
+  ],
+  "connections": {
+    "Constants": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "jsCode": "/**********************************************\n/* Kaniu - Index HTML Geral\n/* Template Unificado para Todas as Páginas\n/*\n/* Este arquivo monta a estrutura HTML final:\n/* - Navbar fixa no topo (altura do logo da sidebar)\n/* - Sidebar lateral\n/* - Conteúdo específico de cada página\n/*\n/* Cada página deve fornecer:\n/* - page_title: Título da página\n/* - navbar_html: Conteúdo da navbar (filtros/ações)\n/* - page_html: Conteúdo principal da página\n/* - page_css: CSS específico da página\n/* - page_script: JavaScript específico da página\n/**********************************************/\n\n// ===== IMPORTA MÓDULOS CSS GLOBAIS =====\nconst cssVariables = $('CSS Variables').first().json.css;\nconst cssFontsBase = $('CSS Fonts Base').first().json.css;\nconst cssLayout = $('CSS Layout').first().json.css;\nconst cssComponents = $('CSS Components').first().json.css;\nconst cssSidebar = $('CSS Sidebar').first().json.css;\nconst cssUtilities = $('CSS Utilities').first().json.css;\n\n// ===== IMPORTA COMPONENTES =====\nconst sidebar_html = $('Sidebar Html').first().json.html;\nconst sidebar_script = $('Sidebar Script').first().json.script;\n\n// ===== RECEBE CONTEÚDO DA PÁGINA ESPECÍFICA =====\n// A página específica deve estar conectada a este nó e fornecer:\nconst page_data = $input.first().json;\nconst page_title = page_data.page_title || 'Kaniu';\nconst navbar_html = page_data.navbar_html || '';\nconst page_html = page_data.page_html || '';\nconst page_css = page_data.page_css || '';\nconst page_script = page_data.page_script || '';\n\n// ===== CONSTANTES =====\nconst constants = $('Constants').first().json;\nconst fav_icon = constants.fav_icon || '';\n\nconst html = `\n<!DOCTYPE html>\n<html lang=\"pt-BR\">\n\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>${page_title}</title>\n\n    <!-- ===== FAVICON ===== -->\n    <link rel=\"icon\" type=\"image/png\" href=\"${fav_icon}\" />\n\n    <!-- ===== FONT AWESOME ===== -->\n    <link href=\"https://viralatinhaz.uzd6db.easypanel.host/assets/fontawesome/css/fontawesome.css\" rel=\"stylesheet\" />\n    <link href=\"https://viralatinhaz.uzd6db.easypanel.host/assets/fontawesome/css/solid.css\" rel=\"stylesheet\" />\n\n    <!-- ===== CSS GLOBAL (MODULAR) ===== -->\n    ${cssVariables}\n    ${cssFontsBase}\n    ${cssLayout}\n    ${cssComponents}\n    ${cssSidebar}\n    ${cssUtilities}\n\n    <!-- ===== CSS DA PÁGINA ===== -->\n    ${page_css}\n</head>\n\n<body>\n  <div class=\"app-shell\">\n\n    <!-- ===== SIDEBAR ===== -->\n    ${sidebar_html}\n\n    <!-- ===== CONTEÚDO PRINCIPAL ===== -->\n    <div class=\"main-with-sidebar\">\n        <main>\n            <!-- ===== NAVBAR NO TOPO DA ÁREA DE CONTEÚDO ===== -->\n            <div class=\"top-navbar\">\n                <div class=\"top-navbar-content\">\n                    ${navbar_html}\n                </div>\n            </div>\n\n            <!-- ===== CONTEÚDO DA PÁGINA ===== -->\n            <div class=\"content-grid\">\n                ${page_html}\n            </div>\n        </main>\n    </div>\n  </div>\n\n  <!-- ===== OVERLAY (para modals) ===== -->\n  <div id=\"overlay\" class=\"overlay\"></div>\n\n  <!-- ===== JAVASCRIPT DA PÁGINA ===== -->\n  ${page_script}\n\n  <!-- ===== SCRIPT DA SIDEBAR ===== -->\n  ${sidebar_script}\n</body>\n\n</html>\n`;\n\nreturn { html };"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1808,
+        16
+      ],
+      "id": "dba60f0f-9f3e-4b4a-ab3a-a54bd391d0bd",
+      "name": "Index Geral"
+    }
+  ],
+  "connections": {
+    "Index Geral": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}

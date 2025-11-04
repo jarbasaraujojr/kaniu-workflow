@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "jsCode": "/**********************************************\n/* Kaniu - Página do Painel\n/* Conteúdo Específico (sem estrutura HTML completa)\n/*\n/* Este arquivo gera apenas o conteúdo específico:\n/* - navbar_html: Tabs de filtro (pendências, peso, saúde)\n/* - page_html: Dashboard com cards  \n/* - page_css: Estilos do painel\n/* - page_script: JavaScript do painel (vazio, pois já está no HTML)\n/**********************************************/\n\n// ===== IMPORTA HTML E CSS DA PÁGINA =====\nconst painel_html = $('Painel Html').first().json.html;\nconst painel_css = $('Painel Css').first().json.css;\n\n// ===== NAVBAR (TABS DE FILTRO) =====\nconst navbar_html = `\n<div class=\"tab-nav\">\n    <button class=\"tab-btn active\" data-tab=\"pendencias\">\n        <i class=\"fa-solid fa-clock\"></i>\n        Pendências\n    </button>\n    <button class=\"tab-btn\" data-tab=\"peso\">\n        <i class=\"fa-solid fa-weight-scale\"></i>\n        Peso\n    </button>\n    <button class=\"tab-btn\" data-tab=\"saude\">\n        <i class=\"fa-solid fa-stethoscope\"></i>\n        Saúde\n    </button>\n</div>\n`;\n\n// ===== CONTEÚDO DA PÁGINA =====\n// NOTA: O painel_html já contém o JavaScript embutido\nconst page_html = painel_html;\n\n// ===== CSS DA PÁGINA =====\nconst page_css = painel_css;\n\n// ===== JAVASCRIPT DA PÁGINA =====\n// NOTA: O script já está incluído no painel_html, então deixamos vazio\nconst page_script = ``;\n\n// ===== RETORNA DADOS PARA O INDEX GERAL =====\nreturn [{\n  json: {\n    page_title: 'Kaniu :: Painel',\n    navbar_html: navbar_html,\n    page_html: page_html,\n    page_css: page_css,\n    page_script: page_script\n  }\n}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1280,
+        96
+      ],
+      "id": "f21884c8-eeea-473a-8532-febc341c714e",
+      "name": "Painel"
+    }
+  ],
+  "connections": {
+    "Painel": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}

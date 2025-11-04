@@ -1,0 +1,53 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "operation": "getAll",
+        "tableId": "_n8n_animais_dados",
+        "returnAll": true,
+        "matchType": "allFilters",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "canil",
+              "condition": "eq",
+              "keyValue": "={{ $('Vars').item.json.canil_id }}"
+            },
+            {
+              "keyName": "status",
+              "condition": "eq",
+              "keyValue": "={{ $('Vars').item.json.status }}"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.supabase",
+      "typeVersion": 1,
+      "position": [
+        176,
+        -240
+      ],
+      "id": "6bf8725c-3db1-4b81-93c3-cc9aa0737f5b",
+      "name": "Get List",
+      "notesInFlow": true,
+      "alwaysOutputData": true,
+      "credentials": {
+        "supabaseApi": {
+          "id": "vfFMnH1cZndqgot0",
+          "name": "Viralatinhaz Supabase"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Get List": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}

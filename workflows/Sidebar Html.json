@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "jsCode": "const base_url = $('Vars').first().json.url;\nconst current_page = $('Vars').first().json.menu;\n\nconst html = `\n    <aside class=\"sidebar\" id=\"sidebar\">\n      <div class=\"sidebar-header\">\n        <button id=\"sidebar-toggle\" class=\"sidebar-toggle\">\n          <i class=\"fa-solid fa-bars\"></i>\n        </button>\n        <img src=\"${$('Constants').first().json.img_logo}\" alt=\"Kaniu\" class=\"sidebar-logo\" />\n      </div>\n\n      <nav class=\"sidebar-menu\">\n        <button class=\"sidebar-item\" data-target=\"painel\">\n          <i class=\"fa-solid fa-chart-pie\"></i><span>Painel</span>\n        </button>\n        <button class=\"sidebar-item\" data-target=\"animais\">\n          <i class=\"fa-solid fa-paw\"></i><span>Animais</span>\n        </button>\n        <button class=\"sidebar-item\" data-target=\"historico\">\n          <i class=\"fa-solid fa-clock-rotate-left\"></i><span>Histórico</span>\n        </button>\n        <button class=\"sidebar-item\" data-target=\"avaliacoes\">\n          <i class=\"fa-solid fa-stethoscope\"></i><span>Avaliações</span>\n        </button>\n        <button class=\"sidebar-item\" data-target=\"tratamentos\">\n          <i class=\"fa-solid fa-prescription-bottle-medical\"></i><span>Tratamentos</span>\n        </button>\n      </nav>\n\n      <div class=\"sidebar-footer\">\n        <button class=\"sidebar-item\" id=\"toggle-theme\">\n          <i class=\"fa-solid fa-circle-half-stroke\"></i><span>Tema</span>\n        </button>\n        <button class=\"sidebar-item\">\n          <i class=\"fa-solid fa-warehouse\"></i><span>Canil</span>\n        </button>\n        <button class=\"sidebar-item\">\n          <i class=\"fa-solid fa-user\"></i><span>Perfil</span>\n        </button>\n      </div>\n    </aside>\n\n    <script>\n      document.addEventListener('DOMContentLoaded', () => {\n        const buttons = document.querySelectorAll('.sidebar-item[data-target]');\n        const currentPage = '${current_page}';\n        console.log('currentPage :: ',currentPage);\n  \n        // Aplica destaque ao botão da página atual\n        buttons.forEach(btn => {\n          const target = btn.getAttribute('data-target');\n            btn.classList.remove('active');\n          if (target === currentPage) {\n            btn.classList.add('active');\n          }\n  \n          // Redireciona diretamente ao clicar\n          btn.addEventListener('click', () => {\n            end_url = \"${base_url}?pagina=\"+target;\n            console.log('target-->',target);\n            window.location.href = end_url;\n          });\n        });\n      });\n  </script>\n`;\n\nreturn {html};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1152,
+        -16
+      ],
+      "id": "48fcb35e-efa8-4b14-863d-4d8257cd5156",
+      "name": "Sidebar Html"
+    }
+  ],
+  "connections": {
+    "Sidebar Html": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}

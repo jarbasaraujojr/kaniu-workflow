@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "jsCode": "/**********************************************\n/* Kaniu - CSS Global\n/* 01 - Variáveis CSS (Design Tokens)\n/*\n/* Este arquivo contém todas as variáveis CSS\n/* usadas em todo o sistema.\n/**********************************************/\n\nconst css = `\n<style id=\"kaniu-variables\">\n/* ==========================================================================\n   VARIÁVEIS CSS (ROOT) - Design System\n   ========================================================================== */\n:root {\n    /* ===== CORES PRINCIPAIS ===== */\n    --primary-color: #5A5D7F;\n    --primary-background: #5A5D7FA0;\n    --primary-soft: #5A5D7F10;\n    --primary-strong: #5A5D7FAA;\n\n    /* ===== CORES DE FUNDO ===== */\n    --background-light: #EEF2F9;\n    --background-soft: #F5F6FB;\n    --card-background: #FFFFFF;\n\n    /* ===== CORES DE TEXTO ===== */\n    --text-dark: #372D1F;\n    --text-light: #6B7280;\n    --text-faded: #A0A6B5;\n\n    /* ===== CORES DE ALERTA ===== */\n    --warning-color: #C62828;\n    --success-color: #10B981;\n    --info-color: #3B82F6;\n\n    /* ===== BORDAS ===== */\n    --border-color: #E5E7F2;\n\n    /* ===== RAIOS DE BORDA ===== */\n    --radius-lg: 18px;\n    --radius-md: 12px;\n    --radius-sm: 6px;\n\n    /* ===== ESPAÇAMENTOS ===== */\n    --spacing-xs: 0.25rem;\n    --spacing-sm: 0.5rem;\n    --spacing-md: 1rem;\n    --spacing-lg: 1.5rem;\n    --spacing-xl: 2rem;\n    --spacing-2xl: 3rem;\n\n    /* ===== FONTES ===== */\n    --font-family-base: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;\n    --font-family-display: 'GoodDog', 'Inter', sans-serif;\n\n    --font-size-xs: 0.75rem;\n    --font-size-sm: 0.875rem;\n    --font-size-base: 1rem;\n    --font-size-lg: 1.125rem;\n    --font-size-xl: 1.25rem;\n    --font-size-2xl: 1.5rem;\n    --font-size-3xl: 2rem;\n\n    /* ===== PESOS DE FONTE ===== */\n    --font-weight-normal: 400;\n    --font-weight-medium: 500;\n    --font-weight-semibold: 600;\n    --font-weight-bold: 700;\n\n    /* ===== TRANSIÇÕES ===== */\n    --transition-fast: 120ms ease;\n    --transition-normal: 200ms ease;\n    --transition-slow: 300ms ease;\n\n    /* ===== SOMBRAS ===== */\n    --shadow-sm: 0 2px 5px rgba(0, 0, 0, 0.1);\n    --shadow-md: 0 8px 18px rgba(90, 93, 127, 0.18);\n    --shadow-lg: 0 15px 45px rgba(15, 23, 42, 0.05);\n    --shadow-xl: 0 20px 60px rgba(15, 23, 42, 0.12);\n\n    /* ===== Z-INDEX ===== */\n    --z-dropdown: 100;\n    --z-sticky: 200;\n    --z-overlay: 300;\n    --z-modal: 400;\n    --z-tooltip: 500;\n\n    /* ===== BOTÕES ===== */\n    --button-padding: 6px 12px;\n    --button-font-size: 0.85rem;\n    --button-border-radius: 6px;\n\n    /* ===== TABS/TOOLBAR ===== */\n    --tab-toolbar-h: 44px;\n    --tab-content-pt: 20px;\n    --tab-header-offset: var(--tab-content-pt);\n}\n\n/* Ajuste de Altura da Toolbar para Telas Menores */\n@media (max-width: 768px) {\n    :root {\n        --tab-toolbar-h: 52px;\n    }\n}\n\n/* ===== MODO ESCURO (ativo - detecta tema do OS/navegador) ===== */\n@media (prefers-color-scheme: dark) {\n    :root {\n        --background-light: #0F172A;\n        --background-soft: #1E293B;\n        --card-background: #1E293B;\n        --text-dark: #E2E8F0;\n        --text-light: #94A3B8;\n        --text-faded: #64748B;\n        --border-color: #334155;\n    }\n}\n</style>\n`;\n\nreturn { css };"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1808,
+        -592
+      ],
+      "id": "ba6c9f64-906c-4299-808e-c7f06c3d5ef1",
+      "name": "CSS Variables"
+    }
+  ],
+  "connections": {
+    "CSS Variables": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "path": "kaniu-admin-dev-meg",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -3040,
+        176
+      ],
+      "id": "792490ce-66e8-49b6-a56d-73bba0349ff6",
+      "name": "ProjetoMeg",
+      "webhookId": "a4212be2-695f-45b6-b929-3931d5a5a071"
+    }
+  ],
+  "connections": {
+    "ProjetoMeg": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}

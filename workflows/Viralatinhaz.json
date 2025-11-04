@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "path": "kaniu-admin-dev-viralatinhaz",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -3040,
+        -16
+      ],
+      "id": "057768b3-21b6-401f-85f3-a85ff0c49422",
+      "name": "Viralatinhaz",
+      "webhookId": "01ea63a1-2994-45f8-9816-0a0714b954be"
+    }
+  ],
+  "connections": {
+    "Viralatinhaz": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {
+    "Viralatinhaz": [
+      {
+        "headers": {
+          "host": "karah-n8n.uzd6db.easypanel.host",
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+          "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+          "accept-encoding": "gzip, deflate, br, zstd",
+          "accept-language": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+          "cookie": "rl_page_init_referrer=RudderEncrypt%3AU2FsdGVkX1%2B5OIRs0zOREdIXZ2O01PfGmIx9NQEer4w%3D; rl_page_init_referring_domain=RudderEncrypt%3AU2FsdGVkX19i3FzRlQDwtE0KmWw0OtCgQcUeTIZ0S1k%3D; rl_anonymous_id=RudderEncrypt%3AU2FsdGVkX1%2FNNYgsuWbL541cx0KlNKYaKH1VMGfGSXJLXvsX5x72ZGoTCwCVgW%2BsbQpPCgJadBQBjtermkFb8g%3D%3D; rl_user_id=RudderEncrypt%3AU2FsdGVkX19TQqdHK6MIO9swjW1DZPkvSAqSnrTd9GxSDn1rFPSfWL6fhB1dK5HIC%2BdwR%2BSdjWOqQP7cg86bNqfc8%2F70jmUZkDD0XRPE%2BVwaIBpSR1UXgUmHri1Ia4%2ByT%2FG1ut4bGymYyzb0NW0eXlEp6cL4Z0GBwCI2i45L2pc%3D; rl_trait=RudderEncrypt%3AU2FsdGVkX18uIzFy0hy5IHvguVKsPhcR3fjTf0VAe2mS2SB17NnTXdvuHOiDToCVVLQAIh6WYoA12LKlO0MWYGl1OldR%2FgR91gCOen1dZ4O6oIS94i7PJflM%2BHz%2Fiv5%2FCDjb4gmzDaQUFRL1mruW8OK1mm6ayegYuxwp%2Btfxw7w%3D; ph_phc_4URIAm1uYfJO7j8kWSe0J8lc8IqnstRLS7Jx8NcakHo_posthog=%7B%22distinct_id%22%3A%22c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026%2336e98418-cb69-4c27-b2c6-02d98ffe06fd%22%2C%22%24sesid%22%3A%5B1762211401051%2C%22019a4bf6-f1c8-788d-b050-218f6c4524cf%22%2C1762211066311%5D%2C%22%24epp%22%3Atrue%2C%22%24initial_person_info%22%3A%7B%22r%22%3A%22%24direct%22%2C%22u%22%3A%22https%3A%2F%2Fkarah-n8n.uzd6db.easypanel.host%2Fsignin%3Fredirect%3D%25252Fhome%25252Fworkflows%22%7D%7D; rl_session=RudderEncrypt%3AU2FsdGVkX1%2BgXC6oT%2F0mQTIIbdmPle9sPJ40%2F7Jd9tXM28vI5uX0q7teBqh2MwGPn8DewaXlyj%2Be0rbi3C%2BbGP3xTqy9zGqBcpRMKFvix7IpsCRMFIyyxEVeaDBTO6O9%2BFw8HblCiao1IAXlsHsb5w%3D%3D",
+          "dnt": "1",
+          "if-none-match": "W/\"15a2b-uKCtS1WGQiBAMF5+ih+1Y9lpZDo\"",
+          "priority": "u=0, i",
+          "sec-ch-ua": "\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+          "sec-ch-ua-mobile": "?0",
+          "sec-ch-ua-platform": "\"Windows\"",
+          "sec-fetch-dest": "document",
+          "sec-fetch-mode": "navigate",
+          "sec-fetch-site": "cross-site",
+          "sec-fetch-user": "?1",
+          "upgrade-insecure-requests": "1",
+          "x-forwarded-for": "191.6.254.250",
+          "x-forwarded-host": "karah-n8n.uzd6db.easypanel.host",
+          "x-forwarded-port": "443",
+          "x-forwarded-proto": "https",
+          "x-forwarded-server": "03196bb10cdb",
+          "x-real-ip": "191.6.254.250"
+        },
+        "params": {},
+        "query": {
+          "animal_id": "8bd4401b-a768-40d6-ba0d-79c5e7a05304"
+        },
+        "body": {},
+        "webhookUrl": "https://karah-n8n.uzd6db.easypanel.host/webhook/kaniu-admin-dev-viralatinhaz",
+        "executionMode": "production"
+      }
+    ]
+  },
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "jsCode": "/**********************************************\n/* Kaniu - CSS Global\n/* 02 - Fontes e Estilos Base\n/*\n/* Importação de fontes e reset/estilos base\n/**********************************************/\n\nconst css = `\n<style id=\"kaniu-fonts-base\">\n/* ==========================================================================\n   IMPORTAÇÕES E FONTES\n   ========================================================================== */\n@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');\n\n@font-face {\n    font-family: 'GoodDog';\n    src: url('https://viralatinhaz.uzd6db.easypanel.host/assets/fonts/GoodDog.ttf') format('truetype');\n    font-weight: normal;\n    font-style: normal;\n}\n\n/* ==========================================================================\n   ESTILOS BASE\n   ========================================================================== */\n* {\n    box-sizing: border-box;\n}\n\nhtml {\n    height: 100%;\n}\n\nbody {\n    font-family: var(--font-family-base);\n    margin: 0;\n    padding: 0;\n    background: var(--background-light);\n    color: var(--text-dark);\n    min-height: 100vh;\n    display: flex;\n    flex-direction: column;\n    line-height: 1.6;\n}\n\n/* ===== LINKS ===== */\na {\n    color: inherit;\n    text-decoration: none;\n    transition: color var(--transition-fast);\n}\n\na:hover {\n    color: var(--primary-color);\n}\n\n/* ===== INPUTS E FORMS ===== */\nbutton,\ninput,\nselect,\ntextarea {\n    font-family: var(--font-family-base);\n    font-size: inherit;\n}\n\nbutton {\n    cursor: pointer;\n}\n\nbutton:focus,\ninput:focus,\nselect:focus,\ntextarea:focus {\n    outline: none;\n}\n\n/* ===== ÍCONES ===== */\ni {\n    color: inherit;\n}\n\n/* ===== HEADINGS ===== */\nh1, h2, h3, h4, h5, h6 {\n    margin: 0;\n    line-height: 1.2;\n}\n\n/* ===== SCROLLBAR CUSTOMIZADA (WEBKIT) ===== */\n::-webkit-scrollbar {\n    width: 8px;\n    height: 8px;\n}\n\n::-webkit-scrollbar-track {\n    background: var(--background-light);\n    border-radius: 4px;\n}\n\n::-webkit-scrollbar-thumb {\n    background-color: var(--border-color);\n    border-radius: 4px;\n    border: 2px solid var(--background-light);\n}\n\n::-webkit-scrollbar-thumb:hover {\n    background-color: var(--primary-color);\n}\n\n/* ===== SCROLLBAR (FIREFOX) ===== */\n* {\n    scrollbar-width: thin;\n    scrollbar-color: var(--border-color) var(--background-light);\n}\n</style>\n`;\n\nreturn { css };"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1808,
+        -448
+      ],
+      "id": "d003e397-a571-4272-a942-9de358cab443",
+      "name": "CSS Fonts Base"
+    }
+  ],
+  "connections": {
+    "CSS Fonts Base": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}

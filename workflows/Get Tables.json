@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "workflowId": {
+          "__rl": true,
+          "value": "EWFne3J2f3OQzFT4",
+          "mode": "list",
+          "cachedResultUrl": "/workflow/EWFne3J2f3OQzFT4",
+          "cachedResultName": "Kaniu Supabase Categories"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": true
+        },
+        "options": {
+          "waitForSubWorkflow": true
+        }
+      },
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.2,
+      "position": [
+        -240,
+        -64
+      ],
+      "id": "ec3bb6ef-b221-457f-be7d-be419a2338d3",
+      "name": "Get Tables",
+      "notesInFlow": true
+    }
+  ],
+  "connections": {
+    "Get Tables": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}

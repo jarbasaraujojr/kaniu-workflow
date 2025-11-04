@@ -1,0 +1,31 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "path": "kaniu-admin-dev-teste",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -3024,
+        -208
+      ],
+      "id": "e5d5c223-08dc-4bc2-bac7-763cf27356f8",
+      "name": "Teste",
+      "webhookId": "01ea63a1-2994-45f8-9816-0a0714b954be"
+    }
+  ],
+  "connections": {
+    "Teste": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}

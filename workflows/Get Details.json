@@ -1,0 +1,44 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "operation": "get",
+        "tableId": "_n8n_animais_dados",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "animal_id",
+              "keyValue": "={{ $('Vars').item.json.query.animal_id }}"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.supabase",
+      "typeVersion": 1,
+      "position": [
+        176,
+        -64
+      ],
+      "id": "ba16dc70-0d8a-4f3c-ac0a-d6cccc653cc7",
+      "name": "Get Details",
+      "notesInFlow": true,
+      "credentials": {
+        "supabaseApi": {
+          "id": "vfFMnH1cZndqgot0",
+          "name": "Viralatinhaz Supabase"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Get Details": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}

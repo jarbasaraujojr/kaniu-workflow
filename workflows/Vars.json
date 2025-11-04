@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a7a4588b-5dc6-4323-a644-d991280bfa27",
+              "name": "url",
+              "value": "={{ $json.webhookUrl }}",
+              "type": "string"
+            },
+            {
+              "id": "052935fa-e0ea-4f3c-bdde-0ec176e58084",
+              "name": "host",
+              "value": "={{ $json.headers.host }}",
+              "type": "string"
+            },
+            {
+              "id": "2b7c7efc-8a80-484d-bd18-d32dd4838a71",
+              "name": "query",
+              "value": "={{ $json.query }}",
+              "type": "object"
+            },
+            {
+              "id": "009f4d06-3e12-4220-a183-265223f206a9",
+              "name": "canil_id",
+              "value": "={{ $('Viralatinhaz').isExecuted ? 1 : $('ProjetoMeg').isExecuted ? 23 : $('Teste').isExecuted ? 14 : 0 }}",
+              "type": "string"
+            },
+            {
+              "id": "1761e4df-4d37-47ad-b55c-8f435767fce4",
+              "name": "animal_id",
+              "value": "={{ $json.query.animal_id }}",
+              "type": "string"
+            },
+            {
+              "id": "815f5903-96dd-4c48-ba02-9dcf38b7096d",
+              "name": "status",
+              "value": "={{ $json.query.status || 'Abrigado'}}",
+              "type": "string"
+            },
+            {
+              "id": "88df0e20-1c99-42cf-97bb-98283ada0e03",
+              "name": "pagina",
+              "value": "={{ $json.query?.pagina || \n  ( $json.query?.animal_id ? 'animal' : $json.query?.status ? 'animais' : 'painel' )\n}}",
+              "type": "string"
+            },
+            {
+              "id": "07a599af-2608-4746-84e5-731be01ce302",
+              "name": "menu",
+              "value": "={{ \n  $json.query?.pagina ||\n  ( \n    ($json.query?.animal_id || $json.query?.status) ? \n      'animais' : \n      'painel'\n  ) \n}}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -2736,
+        -16
+      ],
+      "id": "b44037a7-b62c-4eaa-9d42-51e1df5e9eb8",
+      "name": "Vars"
+    }
+  ],
+  "connections": {
+    "Vars": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "c241ff24a9ad53940b8c3b07f3121394f2a5667daf04331aaa56a13d92e8e026"
+  }
+}
